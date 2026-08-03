@@ -1,0 +1,11 @@
+body{
+    background-color: #a13939;
+    color: #333;
+    padding: 20px;
+}
+#div1{
+    background-color: #36fcba;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 20px;
+}
